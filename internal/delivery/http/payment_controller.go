@@ -2,6 +2,7 @@ package http
 
 import (
 	"context"
+	"crypto/subtle"
 	"encoding/json"
 	"golectro-payment/internal/constants"
 	"golectro-payment/internal/delivery/grpc/client"
@@ -119,10 +120,22 @@ func (pc *PaymentController) GetInvoice(ctx *gin.Context) {
 	ctx.JSON(res.StatusCode, res)
 }
 
-func (pc *PaymentController) XenditCallback(ctx *gin.Context) {
-	token := ctx.GetHeader("x-callback-token")
+// ValidCallbackToken compares the x-callback-token header with the configured token in constant time.
+func ValidCallbackToken(got, expected string) bool {
+	return expected != "" && subtle.ConstantTimeCompare([]byte(got), []byte(expected)) == 1
+}
 
-	if token != pc.Viper.GetString("XENDIT_TOKEN") {
+func (pc *PaymentController) XenditCallback(ctx *gin.Context) {
+	expected := pc.Viper.GetString("XENDIT_TOKEN")
+	if expected == "" {
+		// Without a configured token every request would match an empty header, so refuse all callbacks.
+		pc.Log.Error("XENDIT_TOKEN is not set; rejecting Xendit callback")
+		res := utils.FailedResponse(ctx, http.StatusInternalServerError, constants.InternalServerError, nil)
+		ctx.AbortWithStatusJSON(res.StatusCode, res)
+		return
+	}
+
+	if !ValidCallbackToken(ctx.GetHeader("x-callback-token"), expected) {
 		pc.Log.Error("Invalid Xendit callback token")
 		res := utils.FailedResponse(ctx, http.StatusUnauthorized, constants.UnauthorizedAccess, nil)
 		ctx.AbortWithStatusJSON(res.StatusCode, res)

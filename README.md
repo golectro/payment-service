@@ -6,8 +6,8 @@ Invoices and payments through Xendit. Part of [Golectro](https://github.com/gole
 
 ## Responsibilities
 - Creates Xendit invoices for orders, reading the order from the Order service (gRPC).
-- Receives Xendit callbacks, checked against the `x-callback-token` header, updates the invoice, and publishes a payment
-  event to Kafka for the Order service.
+- Receives Xendit callbacks, checked against the `x-callback-token` header in constant time (all callbacks are refused
+  while `XENDIT_TOKEN` is empty), updates the invoice, and publishes a payment event to Kafka for the Order service.
 
 ## REST API
 Base path `/api/v1`. Endpoints marked 🔒 need a Keycloak access token (`Authorization: Bearer …`), verified against the
