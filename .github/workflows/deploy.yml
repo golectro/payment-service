@@ -1,9 +1,9 @@
 name: Deploy to VPS
 
+# Manual only: run it from the Actions tab when the VPS and its secrets
+# (VPS_HOST, VPS_USER, VPS_SSH_KEY) are set up.
 on:
-  push:
-    branches:
-      - main
+  workflow_dispatch:
 
 jobs:
   deploy:
