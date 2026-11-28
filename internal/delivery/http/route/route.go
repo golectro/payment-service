@@ -1,7 +1,7 @@
 package route
 
 import (
-	"golectro-payment/internal/delivery/http"
+	"github.com/golectro/payment-service/internal/delivery/http"
 
 	"github.com/gin-gonic/gin"
 	"github.com/spf13/viper"

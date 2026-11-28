@@ -2,7 +2,7 @@ package usecase
 
 import (
 	"context"
-	"golectro-payment/internal/model"
+	"github.com/golectro/payment-service/internal/model"
 	"time"
 
 	"go.mongodb.org/mongo-driver/mongo"

@@ -2,7 +2,7 @@ package middleware
 
 import (
 	"context"
-	"golectro-payment/internal/usecase"
+	"github.com/golectro/payment-service/internal/usecase"
 	"time"
 
 	"github.com/gin-gonic/gin"

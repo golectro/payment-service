@@ -1,8 +1,8 @@
 package config
 
 import (
-	"golectro-payment/internal/delivery/http/middleware"
-	"golectro-payment/internal/usecase"
+	"github.com/golectro/payment-service/internal/delivery/http/middleware"
+	"github.com/golectro/payment-service/internal/usecase"
 
 	"github.com/gin-gonic/gin"
 	"github.com/redis/go-redis/v9"

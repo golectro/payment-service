@@ -1,6 +1,6 @@
 package constants
 
-import "golectro-payment/internal/model"
+import "github.com/golectro/payment-service/internal/model"
 
 var (
 	InvoiceCreated = model.Message{

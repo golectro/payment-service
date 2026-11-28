@@ -1,4 +1,4 @@
-module golectro-payment
+module github.com/golectro/payment-service
 
 go 1.24.2
 

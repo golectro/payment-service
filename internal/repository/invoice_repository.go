@@ -1,7 +1,7 @@
 package repository
 
 import (
-	"golectro-payment/internal/entity"
+	"github.com/golectro/payment-service/internal/entity"
 
 	"github.com/google/uuid"
 	"github.com/sirupsen/logrus"

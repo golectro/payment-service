@@ -2,8 +2,8 @@ package usecase
 
 import (
 	"context"
-	"golectro-payment/internal/model"
-	"golectro-payment/internal/utils"
+	"github.com/golectro/payment-service/internal/model"
+	"github.com/golectro/payment-service/internal/utils"
 	"time"
 
 	"github.com/go-playground/validator/v10"

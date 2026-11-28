@@ -1,7 +1,7 @@
 package migrations
 
 import (
-	"golectro-payment/internal/entity"
+	"github.com/golectro/payment-service/internal/entity"
 
 	"gorm.io/gorm"
 )

@@ -2,9 +2,9 @@ package middleware
 
 import (
 	"encoding/json"
-	"golectro-payment/internal/constants"
-	"golectro-payment/internal/model"
-	"golectro-payment/internal/utils"
+	"github.com/golectro/payment-service/internal/constants"
+	"github.com/golectro/payment-service/internal/model"
+	"github.com/golectro/payment-service/internal/utils"
 	"net/http"
 	"time"
 

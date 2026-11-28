@@ -6,7 +6,7 @@ import (
 	"strings"
 	"time"
 
-	"golectro-payment/internal/model"
+	"github.com/golectro/payment-service/internal/model"
 
 	"github.com/gin-gonic/gin"
 )

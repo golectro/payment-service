@@ -3,7 +3,7 @@ package utils
 import (
 	"errors"
 	"fmt"
-	"golectro-payment/internal/model"
+	"github.com/golectro/payment-service/internal/model"
 	"strings"
 )
 

@@ -1,7 +1,7 @@
 package http
 
 import (
-	"golectro-payment/internal/utils"
+	"github.com/golectro/payment-service/internal/utils"
 	"net/http"
 
 	"github.com/gin-gonic/gin"

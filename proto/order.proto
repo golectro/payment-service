@@ -2,7 +2,7 @@ syntax = "proto3";
 
 package order;
 
-option go_package = "golectro-order/internal/delivery/grpc/proto/order;order";
+option go_package = "github.com/golectro/payment-service/internal/delivery/grpc/proto/order;order";
 
 service OrderService {
     rpc GetOrderByID (GetOrderByIdRequest) returns (GetOrderByIdResponse);

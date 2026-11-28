@@ -1,8 +1,8 @@
 package utils
 
 import (
-	"golectro-payment/internal/constants"
-	"golectro-payment/internal/model"
+	"github.com/golectro/payment-service/internal/constants"
+	"github.com/golectro/payment-service/internal/model"
 
 	"github.com/go-playground/locales/en"
 	"github.com/go-playground/locales/id"

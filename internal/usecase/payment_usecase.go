@@ -2,11 +2,11 @@ package usecase
 
 import (
 	"context"
-	"golectro-payment/internal/constants"
-	"golectro-payment/internal/entity"
-	"golectro-payment/internal/model"
-	"golectro-payment/internal/repository"
-	"golectro-payment/internal/utils"
+	"github.com/golectro/payment-service/internal/constants"
+	"github.com/golectro/payment-service/internal/entity"
+	"github.com/golectro/payment-service/internal/model"
+	"github.com/golectro/payment-service/internal/repository"
+	"github.com/golectro/payment-service/internal/utils"
 
 	"github.com/go-playground/validator/v10"
 	"github.com/google/uuid"

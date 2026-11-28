@@ -1,12 +1,12 @@
 package config
 
 import (
-	"golectro-payment/internal/delivery/grpc/client"
-	"golectro-payment/internal/delivery/http"
-	"golectro-payment/internal/delivery/http/middleware"
-	"golectro-payment/internal/delivery/http/route"
-	"golectro-payment/internal/repository"
-	"golectro-payment/internal/usecase"
+	"github.com/golectro/payment-service/internal/delivery/grpc/client"
+	"github.com/golectro/payment-service/internal/delivery/http"
+	"github.com/golectro/payment-service/internal/delivery/http/middleware"
+	"github.com/golectro/payment-service/internal/delivery/http/route"
+	"github.com/golectro/payment-service/internal/repository"
+	"github.com/golectro/payment-service/internal/usecase"
 
 	"github.com/gin-gonic/gin"
 	"github.com/go-playground/validator/v10"

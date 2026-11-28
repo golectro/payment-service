@@ -2,8 +2,8 @@ package main
 
 import (
 	"fmt"
-	"golectro-payment/internal/command"
-	"golectro-payment/internal/config"
+	"github.com/golectro/payment-service/internal/command"
+	"github.com/golectro/payment-service/internal/config"
 )
 
 func main() {
